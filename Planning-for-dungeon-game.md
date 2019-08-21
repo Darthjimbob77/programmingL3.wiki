@@ -5,3 +5,5 @@ Game concept: dungeon maze game
 you play as a wizard exploring small dungeon, finding keys, killing orcs and goblins, casting fireball( maybe other spells too) 
 
 simple wasd movement with  "e" or space for spells. Maybe 1234 instead if i can make several spells.
+
+https://developer.mozilla.org/en-US/docs/Games/Techniques/Tilemaps
