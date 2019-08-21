@@ -8,3 +8,4 @@ simple wasd movement with  "e" or space for spells. Maybe 1234 instead if i can 
 
 https://developer.mozilla.org/en-US/docs/Games/Techniques/Tilemaps
 http://mozdevs.github.io/gamedev-js-tiles/square/scroll.html   -tile technique
+https://github.com/mozdevs/gamedev-js-tiles/blob/gh-pages/performance/offcanvas.js
