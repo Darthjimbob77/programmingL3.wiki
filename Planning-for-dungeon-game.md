@@ -7,3 +7,4 @@ you play as a wizard exploring small dungeon, finding keys, killing orcs and gob
 simple wasd movement with  "e" or space for spells. Maybe 1234 instead if i can make several spells.
 
 https://developer.mozilla.org/en-US/docs/Games/Techniques/Tilemaps
+http://mozdevs.github.io/gamedev-js-tiles/square/scroll.html   -tile technique
